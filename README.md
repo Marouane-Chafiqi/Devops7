@@ -13,10 +13,6 @@ cd mon-app-qualite && .\mvnw.cmd clean test
 
 ## Captures d'écran d'exécution
 
-
-
-### 2. `sonar-project.properties` et `.github/workflows/sonarqube.yml`
-![`sonar-project.properties` et `.github/workflows/sonarqube.yml`](screenshots/02-sonar-properties-et-workflow.png)
-
-### 3. Stack Docker Compose SonarQube validée (`sonarqube:community`)
-![Stack Docker Compose SonarQube validée (`sonarqube:community`)](screenshots/03-sonarqube-docker-compose.png)
+<img width="983" height="399" alt="03-sonarqube-docker-compose" src="https://github.com/user-attachments/assets/e016d456-5143-4fcb-9d02-580264bd2498" />
+<img width="983" height="399" alt="02-sonar-properties-et-workflow" src="https://github.com/user-attachments/assets/4366a21c-d4ad-4176-8823-41edd2c0151f" />
+<img width="983" height="399" alt="01-maven-compile-et-tests" src="https://github.com/user-attachments/assets/eaf0fbff-0b0a-4f31-8c0a-6162c102683b" />
